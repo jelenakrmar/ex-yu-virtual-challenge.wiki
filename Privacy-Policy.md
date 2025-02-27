@@ -20,4 +20,4 @@ You can manage these permissions at any time in your device’s settings.
 
 **4. Contact**
 
-If you have any questions about privacy, contact us at: virtual.walking.challenge [at] gmail [dot] com 
+If you have any questions about privacy, contact us at: **virtual.walking.challenge [at] gmail [dot] com**
