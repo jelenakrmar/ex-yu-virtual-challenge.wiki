@@ -1,4 +1,4 @@
-![](https://github.com/jelenakrmar/ex-yu-virtual-challenge/blob/4faf40994f74cf4b2f7ec0f926d042a7f48daee0/cover.png)
+![](https://github.com/jelenakrmar/ex-yu-virtual-challenge/blob/main/cover.png?raw=true)
 
 ## About the app
 
