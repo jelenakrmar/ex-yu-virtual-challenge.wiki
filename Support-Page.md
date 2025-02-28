@@ -29,7 +29,7 @@ Please send us an email with a description of the issue, your device model, and 
 
 
 ## Privacy Policy
-Read our full [Privacy Policy](https://github.com/jelenakrmar/enchanted_countdown/wiki/Privacy-Policy) to understand how we handle your data.
+Read our full [Privacy Policy](https://github.com/jelenakrmar/ex-yu-virtual-challenge/wiki/Privacy-Policy) to understand how we handle your data.
 
 ---
 
