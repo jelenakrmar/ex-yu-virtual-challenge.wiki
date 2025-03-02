@@ -1,6 +1,6 @@
 ![](https://github.com/jelenakrmar/ex-yu-virtual-challenge/blob/main/cover.png?raw=true)
 
-## About the app
+## About the Ex-YU Walking Challenge
 
 This Apple Watch app turns your daily walks into a nostalgic journey through the former Yugoslavia. Using your Apple Health distance data, it challenges you to "virtually" walk through all ex-Yugoslav capitals — starting in Skopje, then Podgorica, Sarajevo, Belgrade, Zagreb, and finally Ljubljana.
 
