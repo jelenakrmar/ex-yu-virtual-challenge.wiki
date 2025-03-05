@@ -9,7 +9,7 @@ At each capital, you unlock a beautiful photo of the city. Along the way, discov
 Inspired by the stories of our grandparents, who used to say they walked **_"20 km to school, uphill both ways,"_** this app brings back the adventure of travel by foot. It's a reminder that no matter the distances between us, we remain neighbors, connected by history, culture, and shared memories.
 
 Lace up your shoes and start walking — one step at a time! 
-[Download from the app store]()
+[Download from the App Store](https://apps.apple.com/us/app/ex-yu-walking-challenge/id6740170786)
 
 
 ## More details about how it works:
